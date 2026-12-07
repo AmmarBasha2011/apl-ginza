@@ -2,7 +2,7 @@
   "name": "ginza",
   "package": "ginza",
   "version": "1.0.0",
-  "title": "مكتبة ginza — مكتبة ginza للغة APL للغة APL",
+  "title": "مكتبة ginza للغة APL",
   "description": "مكتبة ginza للغة APL. كلمات عربية للغة APL تلف حزمة ginza.",
   "entry": "ginza_funcs.py",
   "license": "PSF-2.0",
