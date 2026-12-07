@@ -1,0 +1,20 @@
+{
+  "name": "ginza",
+  "package": "ginza",
+  "version": "1.0.0",
+  "title": "مكتبة ginza — مكتبة ginza للغة APL للغة APL",
+  "description": "مكتبة ginza للغة APL. كلمات عربية للغة APL تلف حزمة ginza.",
+  "entry": "ginza_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ginza"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ginza"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ginza"
+}
